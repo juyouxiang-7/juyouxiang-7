@@ -5,7 +5,7 @@
 654 条用例 / 626 个测试点・157 条接口 + 118 条 UI 自动化全部通过・本周期 76 条缺陷闭环・28 个功能点逐行追溯到用例与结果
 `Python` `Selenium` `Pytest` `Requests` `Allure` `MySQL` `PO 模式` `Excel 数据驱动`
 
-**青商城 APP・全流程测试（开源电商 CoolMallKotlin v1.1.2）**
+**[青商城 APP・全流程测试（开源电商 CoolMallKotlin v1.1.2）](https://github.com/juyouxiang-7/qing-mall-app-test)**
 
 457 条用例・61 个 OpenAPI 端点覆盖 51 个（83.6%）・50 条缺陷（S1×1 / S2×11）・自动化与手工双轨
 `Python` `Pytest` `Chucker` `Fiddler` `ADB` `Logcat` `SQL`
