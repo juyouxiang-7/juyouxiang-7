@@ -7,9 +7,8 @@
 
 **[青商城 APP・全流程测试（开源电商 CoolMallKotlin v1.1.2）](https://github.com/juyouxiang-7/qing-mall-app-test)**
 
-457 条用例・61 个 OpenAPI 端点覆盖 51 个（83.6%）・50 条缺陷（S1×1 / S2×11）・自动化与手工双轨
+457 条用例・61 个 OpenAPI 端点覆盖 51 个（83.6%）・53 条缺陷（S1×1 / S2×11 / S3×17 / S4×22 / S5×2）・自动化与手工双轨
 `Python` `Pytest` `Chucker` `Fiddler` `ADB` `Logcat` `SQL`
-*代码整理后上线，届时此处更新仓库地址。*
 
 ## 技能
 
