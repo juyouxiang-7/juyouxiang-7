@@ -13,6 +13,7 @@
 ## 技能
 
 **测试方法：** 功能测试、接口测试、UI 与接口自动化、APP 专项测试、用例设计（等价类 / 边界值 / 场景法）、STLC 全流程、缺陷分级与闭环管理、测试数据治理
+
 **工具与技术：** Python、Selenium、Pytest、Requests、Allure、JMeter、PO 模式、Excel 数据驱动、Chucker / Fiddler、ADB、Logcat、Monkey、Linux、SQL（MySQL）、OpenAPI、Git、GitHub Actions
 
 ## 联系
